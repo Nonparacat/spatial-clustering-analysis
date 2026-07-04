@@ -63,7 +63,7 @@ python src/spatial_clustering_analysis.py
 
 运行后会在 `figures/` 文件夹下生成聚类散点图和类别特征均值图。
 
-## 简历项目描述
+## 项目亮点
 
 **基于 Python 的空间数据聚类与特征分析项目｜独立完成｜2025.09-2026.03**
 
