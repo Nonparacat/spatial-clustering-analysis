@@ -65,8 +65,6 @@ python src/spatial_clustering_analysis.py
 
 ## 项目亮点
 
-**基于 Python 的空间数据聚类与特征分析项目｜独立完成｜2025.09-2026.03**
-
 - 使用 Python 完成空间样本数据清洗、缺失值处理、变量标准化和特征构建；
 - 基于多维特征指标使用 K-Means 进行聚类分析，识别不同区域类别并比较类别差异；
-- 使用 Pandas、Scikit-learn 和 Matplotlib 输出聚类结果、类别特征对比图和分析结论，形成毕业论文核心分析流程。
+- 使用 Pandas、Scikit-learn 和 Matplotlib 输出聚类结果、类别特征对比图和分析结论，形成可复现的数据分析流程。
